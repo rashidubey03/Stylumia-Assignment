@@ -155,3 +155,5 @@ Instead of writing a standard JSON array (which requires keeping all 10,000 obje
 ## ⏱️ Development & Integration Roadmap
 *   **Phase 1: Proxy and Concurrency Tuning (8 Hours)**: Scaling concurrent async workers, tuning retry parameters, and running edge case tests on accessory/shoes categories.
 *   **Phase 2: Data Pipeline & Queue Setup (6 Hours)**: Persistent database mapping, scheduling configurations (Cron/Airflow), and Slack logging alerts.
+#   S t y l u m i a - A s s i g n m e n t  
+ 
