@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Data outputs and temp files
+data/output.json
+data/output.jsonl
+*.log
+response.html

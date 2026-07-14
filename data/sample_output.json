@@ -1,0 +1,166 @@
+{
+  "product_id": "114140193",
+  "sku_code": "sz2411239496731215",
+  "name": "CovetEZ Casual Strapless Knitted Sleeveless Top In Yellow With Ruched Front And Stripes Cute Tube Top Yellow Tube Top",
+  "url": "https://us.shein.com/CovetEZ-Casual-Strapless-Knitted-Sleeveless-Top-In-Yellow-With-Ruched-Front-And-Stripes-Cute-Tube-Top-Yellow-Tube-Top-p-114140193.html",
+  "category_name": "Women Tops, Blouses & Tee",
+  "category_ids": "2223,1766,2030,4436",
+  "main_image": "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/b7/17515225572b105e42d7a69eeab9655dd25a14adc2_thumbnail_405x552.jpg",
+  "images": [
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/b7/17515225572b105e42d7a69eeab9655dd25a14adc2_thumbnail_405x552.jpg",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/b7/17515225572b105e42d7a69eeab9655dd25a14adc2_thumbnail_900x.webp",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/40/1751522558320fa5d520a05434841adc7d3422e1e3_thumbnail_900x.webp",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/03/1751522561ffafa7b1f2408e06df7e8f558bbdac89_thumbnail_900x.webp",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/83/1751522563517fb425d03763362e4127ee0d457039_thumbnail_900x.webp",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/f4/175152256625450480f7ae40e0b557aaa7c0ceabac_thumbnail_900x.webp",
+    "https://img.ltwebstatic.com/v4/j/pi/2025/07/03/8a/1751522568ab7ae3fbf7796802c418b8fa57a813f8_thumbnail_900x.webp"
+  ],
+  "price_info": {
+    "currency": "USD",
+    "retail_price": 14.09,
+    "retail_price_formatted": "$14.09",
+    "sale_price": 9.59,
+    "sale_price_formatted": "$9.59",
+    "discount_percentage": 35
+  },
+  "in_stock": true,
+  "stock_count": 20,
+  "specifications": {
+    "Details": "Ruched",
+    "Body": "Unlined",
+    "Neckline": "Strapless",
+    "Sleeve Type": "Regular Sleeve",
+    "Style": "Casual",
+    "Occasion": "Vacation",
+    "Hem Shaped": "Asymmetrical",
+    "Lined For Added Warmth": "No",
+    "Festivals": "Independence Day",
+    "Color": "Yellow",
+    "Sleeve Length": "Sleeveless",
+    "Length": "Regular",
+    "Fit Type": "Slim Fit",
+    "Sheer": "No",
+    "Fabric Elasticity": "Medium Stretch",
+    "Material": "Knitted Fabric",
+    "Composition": "4% Elastane",
+    "Care Instructions": "Machine wash or professional dry clean",
+    "Lining": "5% Elastane",
+    "Fabric quality features": "Dimensional Stability"
+  },
+  "variants": [
+    {
+      "sku_code": "I55zzm7oznha",
+      "size": "S",
+      "size_value_id": "568",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "78 cm",
+          "Waist Size": "68-96 cm",
+          "Length": "55/31 cm"
+        },
+        "inch": {
+          "Bust": "30.7 in",
+          "Waist Size": "26.8-37.8 in",
+          "Length": "21.7/12.2 in"
+        }
+      }
+    },
+    {
+      "sku_code": "I55zzm7p7f70",
+      "size": "M",
+      "size_value_id": "417",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "82 cm",
+          "Waist Size": "72-100 cm",
+          "Length": "56/31.4 cm"
+        },
+        "inch": {
+          "Bust": "32.3 in",
+          "Waist Size": "28.3-39.4 in",
+          "Length": "22/12.4 in"
+        }
+      }
+    },
+    {
+      "sku_code": "I55zzm7pfndr",
+      "size": "L",
+      "size_value_id": "387",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "88 cm",
+          "Waist Size": "78-106 cm",
+          "Length": "57.5/32 cm"
+        },
+        "inch": {
+          "Bust": "34.6 in",
+          "Waist Size": "30.7-41.7 in",
+          "Length": "22.6/12.6 in"
+        }
+      }
+    },
+    {
+      "sku_code": "I55zzm7oszpx",
+      "size": "XS",
+      "size_value_id": "755",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "74 cm",
+          "Waist Size": "64-92 cm",
+          "Length": "54/30.6 cm"
+        },
+        "inch": {
+          "Bust": "29.1 in",
+          "Waist Size": "25.2-36.2 in",
+          "Length": "21.3/12 in"
+        }
+      }
+    },
+    {
+      "sku_code": "I7mmt702kidk52",
+      "size": "XXS",
+      "size_value_id": "757",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "70 cm",
+          "Waist Size": "60-88 cm",
+          "Length": "53/30.2 cm"
+        },
+        "inch": {
+          "Bust": "27.6 in",
+          "Waist Size": "23.6-34.6 in",
+          "Length": "20.9/11.9 in"
+        }
+      }
+    },
+    {
+      "sku_code": "I5mnuam77ijiiz",
+      "size": "XL",
+      "size_value_id": "754",
+      "stock": 20,
+      "price": 9.59,
+      "measurements": {
+        "cm": {
+          "Bust": "94 cm",
+          "Waist Size": "84-112 cm",
+          "Length": "59/32.6 cm"
+        },
+        "inch": {
+          "Bust": "37 in",
+          "Waist Size": "33.1-44.1 in",
+          "Length": "23.2/12.8 in"
+        }
+      }
+    }
+  ]
+}
